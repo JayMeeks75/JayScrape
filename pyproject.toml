@@ -1,0 +1,19 @@
+[project]
+name = "jayscrape"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "JayMeeks75", email = "80535406+JayMeeks75@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "scrapy>=2.20.0",
+]
+
+[project.scripts]
+jayscrape = "jayscrape:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
